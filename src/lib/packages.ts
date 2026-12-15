@@ -27,7 +27,8 @@ export const PACKAGE_GROUPS = {
         { name: '@seedcord/plugin-i18n', description: 'Translations with Fluent' },
         { name: '@seedcord/plugin-linked-roles', description: 'Linked roles management' },
         { name: '@seedcord/plugin-tasks', description: 'Cron and scheduled tasks' },
-        { name: '@seedcord/plugin-oauth', description: 'Discord login and user API' }
+        { name: '@seedcord/plugin-oauth', description: 'Discord login and user API' },
+        { name: '@seedcord/plugin-otel', description: 'Traces, metrics and logs' }
     ],
     Tools: [
         { name: '@seedcord/eslint-config', description: 'ESLint config' },
