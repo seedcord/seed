@@ -327,7 +327,7 @@
 
     "@seedcord/custom-id": ["@seedcord/custom-id@1.0.0-rc.0", "", { "dependencies": { "@seedcord/errors": "^1.0.0-rc.0", "discord-api-types": "^0.38.62", "type-fest": "^6.0.3" }, "peerDependencies": { "typescript": "^5.9.3 || ^6.0.0 || ^7.0.0" } }, "sha512-KU/fViPvuwXRhD1D4INGKtPRxYv6tRJTmAk0ucoKghImkFd3yksUBmbBa2Ht9K+j2y3VdDxbGPlCFPNn1CZMGQ=="],
 
-    "@seedcord/docs-search": ["@seedcord/docs-search@./seedcord-docs-search-0.0.0.tgz", { "dependencies": { "@leeoniya/ufuzzy": "^1.0.19", "fumadocs-core": "16.15.18" } }, "sha512-rZ1EvJzGHugVS8a0riDvUQZ49S0bI98AlnzNFILX5ABFg7bHO0ZFMt9VFp3An4tuJM4cvHxf0xV1D/f2id0qaQ=="],
+    "@seedcord/docs-search": ["@seedcord/docs-search@./seedcord-docs-search-0.0.0.tgz", { "dependencies": { "@leeoniya/ufuzzy": "^1.0.19", "fumadocs-core": "16.15.18" } }, "sha512-vEMdvwsTmQvlSt8xuPR7iFkSelr2Jb2iJnUUimAd0M1elUjowdIseDISvipDN/+3MAxtq+IMMIrpHxmlszuAtw=="],
 
     "@seedcord/errors": ["@seedcord/errors@1.0.0-rc.0", "", { "dependencies": { "chalk": "^6.0.1" }, "peerDependencies": { "typescript": "^5.9.3 || ^6.0.0 || ^7.0.0" } }, "sha512-+RMjT5/4dMp1Hn2IjyjyBWNn/GVcr6QkER7MbJCoK0ykT2rJj5VaJOUEJE5vjqzpwvaoiIdZEWf6pqUpBfj/ug=="],
 
