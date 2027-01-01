@@ -7,9 +7,9 @@ import { EmojiPageId, LAST_PAGE } from '#components/emojis/view';
 import type { EmojiScope } from '#lib/emojiStore';
 import type { PageView } from '@seedcord/http';
 
-export class PageButtons extends RowComponent<'button'> {
+export class PageButtons extends RowComponent<'actions'> {
     constructor(scope: EmojiScope, { page, hasPrev, hasNext }: PageView<unknown>) {
-        super('button');
+        super('actions');
 
         this.instance.addComponents(
             new ButtonBuilder()

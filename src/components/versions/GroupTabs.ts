@@ -7,9 +7,9 @@ import { GROUP_NAMES } from '#lib/packages';
 
 import type { VersionsView } from '#components/versions/view';
 
-export class GroupTabs extends RowComponent<'button'> {
+export class GroupTabs extends RowComponent<'actions'> {
     constructor(view: VersionsView) {
-        super('button');
+        super('actions');
 
         this.instance.addComponents(
             GROUP_NAMES.map((tab) =>

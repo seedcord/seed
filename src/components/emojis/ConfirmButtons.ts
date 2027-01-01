@@ -7,9 +7,9 @@ import { countOf } from '#lib/text';
 
 import type { EmojiView } from '#components/emojis/view';
 
-export class ConfirmButtons extends RowComponent<'button'> {
+export class ConfirmButtons extends RowComponent<'actions'> {
     constructor(view: EmojiView, pickedCount: number) {
-        super('button');
+        super('actions');
 
         this.instance.addComponents(
             new ButtonBuilder()

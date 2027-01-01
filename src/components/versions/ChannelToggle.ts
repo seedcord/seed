@@ -6,9 +6,9 @@ import { VersionsNavId } from '#components/versions/view';
 
 import type { VersionsView } from '#components/versions/view';
 
-export class ChannelToggle extends RowComponent<'button'> {
+export class ChannelToggle extends RowComponent<'actions'> {
     constructor(view: VersionsView) {
-        super('button');
+        super('actions');
 
         const channel = view.channel === 'latest' ? 'next' : 'latest';
 

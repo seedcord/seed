@@ -1,5 +1,5 @@
 import { cn, MAIN_CONTENT_ID, PosterButton, tw } from '@seedcord/ui';
-import { accentColor, PREVIEW_EMOJI } from '@seedcord/ui/LinkPreview';
+import { accentColor, PREVIEW_EMOJI } from '@seedcord/ui/cards';
 import { ActionRow, Container, LinkButton, Section, TextDisplay, Thumbnail } from 'discord-component-embed';
 import { ComponentEmbed } from 'discord-component-embed/react';
 

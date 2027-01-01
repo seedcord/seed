@@ -5,9 +5,9 @@ import { ButtonStyle } from 'discord-api-types/v10';
 
 export const GuideMissId = new CustomId('guide-miss').snowflake('searchId');
 
-export class GuideMissButton extends RowComponent<'button'> {
+export class GuideMissButton extends RowComponent<'actions'> {
     constructor(searchId: string) {
-        super('button');
+        super('actions');
 
         this.instance.addComponents(
             new ButtonBuilder()
@@ -18,9 +18,9 @@ export class GuideMissButton extends RowComponent<'button'> {
     }
 }
 
-export class SupportServerButton extends RowComponent<'button'> {
+export class SupportServerButton extends RowComponent<'actions'> {
     constructor() {
-        super('button');
+        super('actions');
 
         this.instance.addComponents(
             new ButtonBuilder()
