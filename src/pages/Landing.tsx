@@ -15,8 +15,8 @@ const ABOUT =
 const INVITE_URL = 'https://discord.com/oauth2/authorize?client_id=1195232619718254663';
 const INVITE_LABEL = 'Add seed';
 
-const HEADING = tw`font-display text-[clamp(2.9rem,7vw,5.75rem)] leading-[0.94] font-semibold tracking-tight text-balance text-(--seed-dark)`;
-const BLURB = tw`mt-7 max-w-xl text-lg/snug font-medium text-pretty text-(--seed-dark)/85 md:text-xl`;
+const HEADING = tw`font-display text-[clamp(2.9rem,7vw,5.75rem)] leading-[0.94] font-semibold tracking-tight text-balance text-(--text)`;
+const BLURB = tw`mt-7 max-w-xl text-lg/snug font-medium text-pretty text-(--text)/85 md:text-xl`;
 
 interface LandingProps {
     origin: string;
@@ -49,7 +49,7 @@ export function Landing({ origin }: LandingProps): ReactNode {
                 className={cn('flex flex-1 flex-col items-center justify-center px-5 py-12 text-center')}
             >
                 <h1 className={HEADING}>
-                    The guide and docs, <span className={cn('text-(--flesh-deep)')}>in Discord</span>.
+                    The guide and docs, <span className={cn('text-(--poster-red)')}>in Discord</span>.
                 </h1>
                 <p className={BLURB}>{ABOUT}</p>
                 <PosterButton variant="solid" wrapperClassName={cn('mt-8')}>

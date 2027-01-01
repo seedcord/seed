@@ -68,11 +68,11 @@ function copyFor(result: LinkedRolesResult<typeof records>): ResultCopy {
     }
 }
 
-const HEADING = tw`font-display text-[clamp(2.4rem,5vw,4rem)] leading-[0.94] font-semibold tracking-tight text-balance text-(--seed-dark)`;
-const TEXT = tw`mt-6 max-w-lg text-lg/snug font-medium text-pretty text-(--seed-dark)/85`;
+const HEADING = tw`font-display text-[clamp(2.4rem,5vw,4rem)] leading-[0.94] font-semibold tracking-tight text-balance text-(--text)`;
+const TEXT = tw`mt-6 max-w-lg text-lg/snug font-medium text-pretty text-(--text)/85`;
 
-const HAS = { icon: Check, tone: tw`text-(--rind-deep)` };
-const LACKS = { icon: X, tone: tw`text-(--flesh-deep)` };
+const HAS = { icon: Check, tone: tw`text-(--poster-green)` };
+const LACKS = { icon: X, tone: tw`text-(--poster-red)` };
 
 function RoleList({ lines }: { lines: RoleLine[] }): ReactNode {
     return (
@@ -80,12 +80,12 @@ function RoleList({ lines }: { lines: RoleLine[] }): ReactNode {
             {lines.map(({ name, has, missing }) => {
                 const { icon, tone } = has ? HAS : LACKS;
                 return (
-                    <li key={name} className={cn('font-medium text-(--seed-dark)')}>
+                    <li key={name} className={cn('font-medium text-(--text)')}>
                         <span className={cn('flex items-center gap-2')}>
                             <Icon icon={icon} size={22} className={tone} />
                             <span className={cn('font-display text-xl font-semibold')}>{name}</span>
                         </span>
-                        {has ? null : <p className={cn('ms-7.5 text-sm text-(--seed-dark)/70')}>{missing}</p>}
+                        {has ? null : <p className={cn('ms-7.5 text-sm text-(--text)/70')}>{missing}</p>}
                     </li>
                 );
             })}

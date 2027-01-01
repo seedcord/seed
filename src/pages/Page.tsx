@@ -1,6 +1,7 @@
-import { cn, GithubIcon, PosterButton, PosterNav, SkipLink } from '@seedcord/ui';
+import { cn, GithubIcon, PosterButton, PosterNav, SkipLink, ThemeProvider } from '@seedcord/ui';
 
 import stylesheet from './styles.css?url';
+import { ThemeSwitch } from './ThemeSwitch';
 
 import type { ReactNode } from 'react';
 
@@ -35,9 +36,19 @@ export function Page({ title, description, children }: PageProps): ReactNode {
                 <link rel="stylesheet" href={stylesheet} />
             </head>
             <body className={cn('flex flex-col')}>
-                <SkipLink />
-                <PosterNav tag="bot" actions={<RepoButton />} />
-                {children}
+                <ThemeProvider>
+                    <SkipLink />
+                    <PosterNav
+                        tag="bot"
+                        actions={
+                            <>
+                                <ThemeSwitch />
+                                <RepoButton />
+                            </>
+                        }
+                    />
+                    {children}
+                </ThemeProvider>
             </body>
         </html>
     );
