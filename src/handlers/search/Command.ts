@@ -1,5 +1,5 @@
 import { Cooldown, Gated, SlashHandler, SlashRoute } from '@seedcord/http';
-import { MessageFlags } from 'discord-api-types/payloads';
+import { MessageFlags } from 'discord-api-types/v10';
 
 import { GuideMissButton } from '#components/GuideMissButton';
 import { NoSearchResults } from '#lib/notices';

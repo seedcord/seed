@@ -19,16 +19,19 @@
         "release": "NODE_ENV=production bun run commands:deploy && bun run deploy",
         "release:secrets": "bun run release --secrets-file .env.production",
         "tc": "tsc --noEmit",
-        "lint": "eslint \"src/**/*.{ts,tsx}\" --cache",
-        "lint:fix": "eslint \"src/**/*.{ts,tsx}\" --fix --cache",
-        "fmt": "prettier --write \"src/**/*.{ts,tsx,css,json,md}\" --cache",
-        "fmt:check": "prettier --check \"src/**/*.{ts,tsx,css,json,md}\" --cache",
-        "check": "bun run tc && bun run lint && bun run fmt:check",
+        "lint": "eslint \"{src,tests}/**/*.{ts,tsx}\" --cache",
+        "lint:fix": "eslint \"{src,tests}/**/*.{ts,tsx}\" --fix --cache",
+        "fmt": "prettier --write \"{src,tests}/**/*.{ts,tsx,css,json,md}\" --cache",
+        "fmt:check": "prettier --check \"{src,tests}/**/*.{ts,tsx,css,json,md}\" --cache",
+        "test": "vitest run",
+        "check": "bun run tc && bun run lint && bun run fmt:check && bun run test",
         "postinstall": "cf workers types"
     },
     "devDependencies": {
         "@cloudflare/vite-plugin": "^2.2.3",
+        "@cloudflare/vitest-plugin": "^1.13.2",
         "@seedcord/eslint-config": "^3.1.1",
+        "@seedcord/testing": "^0.1.0",
         "@seedcord/tsconfig": "3.0.2",
         "@tailwindcss/vite": "^4.3.5",
         "@types/node": "^26.6.12",
@@ -44,7 +47,8 @@
         "seedcord": "1.0.0",
         "tailwindcss": "^4.3.5",
         "typescript": "~6.0",
-        "vite": "^8.4.6"
+        "vite": "^8.4.6",
+        "vitest": "^5.1.2"
     },
     "dependencies": {
         "@discordjs/builders": "^1.16.0",

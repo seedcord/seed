@@ -42,7 +42,7 @@ The app emoji commands only work for me.
 bun run dev
 ```
 
-This opens a tunnel for Discord and hot reloads your changes. Run `bun run check` for types, lint, and formatting.
+This opens a tunnel for Discord and hot reloads your changes. Run `bun run check` for types, lint, formatting, and tests. The tests run the whole bot on a fake Discord and read `.env.test`, so they don't need your secrets.
 
 `/search guide` calls the `seedcord-guide` worker through a service binding. Dev and production bind to different workers, and this worker has to be on the same Cloudflare account as both.
 
